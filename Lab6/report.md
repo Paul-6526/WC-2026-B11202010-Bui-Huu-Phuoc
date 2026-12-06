@@ -209,7 +209,6 @@ The objective of this lab is to use the OAI RFsimulator (`ntn-leo` configuration
 ## 6. Task 5: The Complete NTN Procedure, Compared With Terrestrial NR
 
 ### Step 1: NTN Initial Access MSC
-
 ```mermaid
 sequenceDiagram
     autonumber
