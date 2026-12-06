@@ -12,8 +12,8 @@ The objective of this lab is to use the OAI RFsimulator (`ntn-leo` configuration
 **Extracted Values (`Lab6-NTN-ue.log`):**
 - **Satellite orbit height:** `600` km *(verify exact line in your `grep` screenshot)*
 - **Configured propagation delay:** `20` ms (`--rfsimulator.prop_delay 20`)
-- **Observed downlink delay:** `16.580293` ms *(also observed `18.147182` ms / `18.885125` ms as satellite moves)*
-- **Observed DL Doppler shift:** `57.245146` kHz *(also observed `57.332480` kHz / `57.341459` kHz)*
+- **Observed downlink delay:** `18.885125` ms as satellite moves
+- **Observed DL Doppler shift:** `57.341459` kHz
 - **PCI:** `0`
 
 <img width="2880" height="1336" alt="Screenshot 2026-12-02 085547" src="https://github.com/user-attachments/assets/f47470b9-d3fc-44df-be6e-4d19cb70de7d" />
