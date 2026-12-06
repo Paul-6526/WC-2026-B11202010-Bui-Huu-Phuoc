@@ -222,7 +222,7 @@ sequenceDiagram
     UE->>gNB: 4. Msg1 PRACH<br/>[Wireshark: Frame 8963 RAPID=62; UE log: preambleIndex=62]
     gNB-->>UE: 5. Msg2 RAR (RA-RNTI=57, RAPID=62, TA=3, TC-RNTI=1739)<br/>[Wireshark: Frame 8965]
     UE->>gNB: 6. Msg3 RRCSetupRequest<br/>[Wireshark: Frame 14921 RNTI=64588; Frame 836 RNTI=62279]
-    gNB-->>UE: 7. Msg4 RRCSetup + Contention Resolution<br/>[Wireshark: Frame 14922 RNTI=64588, TxID=1; Frames 837–858 RNTI=62279]
+    gNB-->>UE: 7. Msg4 RRCSetup + Contention Resolution<br/>[Wireshark: Frame 14922 RNTI=64588, TxID=1; Frames 837-858 RNTI=62279]
     UE->>gNB: 8. RRCSetupComplete<br/>[UE log: lines 1973, 2552 Generating RRCSetupComplete; UL PDU missed in gNB PCAP]
     Note over UE: 9. State = NR_RRC_CONNECTED<br/>[UE log: lines 1971, 2549 State = NR_RRC_CONNECTED]
 ```
