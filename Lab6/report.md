@@ -216,15 +216,14 @@ sequenceDiagram
 
     Note over UE,gNB: 1. LEO channel, propagation delay, and Doppler shift [UE log: prop_delay=20 ms, Downlink delay=18.89 ms, Doppler=57.34 kHz]
     Note over UE: 2. Cell Search / Initial Synchronization [UE log: Initial sync successful, PCI=0]
-    gNB-->>UE: 3. MIB, SIB1, and SIB19 broadcast [Wireshark: MIB Frame 3, SIB1 Frame 4, SIB19 Frame 36; UE log line 109]
-    UE->>gNB: 4. Msg1 PRACH [Wireshark: Frame 8963 RAPID=62; UE log: preambleIndex=62]
+    gNB-->>UE: 3. MIB, SIB1, and SIB19 broadcast [Wireshark: MIB Frame 3, SIB1 Frame 4, SIB19 Frame 36, UE log line 109]
+    UE->>gNB: 4. Msg1 PRACH [Wireshark: Frame 8963 RAPID=62, UE log: preambleIndex=62]
     gNB-->>UE: 5. Msg2 RAR (RA-RNTI=57, RAPID=62, TA=3, TC-RNTI=1739) [Wireshark: Frame 8965]
-    UE->>gNB: 6. Msg3 RRCSetupRequest [Wireshark: Frame 14921 RNTI=64588; Frame 836 RNTI=62279]
-    gNB-->>UE: 7. Msg4 RRCSetup + Contention Resolution [Wireshark: Frame 14922 RNTI=64588, TxID=1; Frames 837-858 RNTI=62279]
-    UE->>gNB: 8. RRCSetupComplete [UE log: lines 1973, 2552 Generating RRCSetupComplete; UL PDU missed in gNB PCAP]
+    UE->>gNB: 6. Msg3 RRCSetupRequest [Wireshark: Frame 14921 RNTI=64588, Frame 836 RNTI=62279]
+    gNB-->>UE: 7. Msg4 RRCSetup + Contention Resolution [Wireshark: Frame 14922 RNTI=64588, TxID=1, Frames 837-858 RNTI=62279]
+    UE->>gNB: 8. RRCSetupComplete [UE log: lines 1973, 2552 Generating RRCSetupComplete, UL PDU missed in gNB PCAP]
     Note over UE: 9. State = NR_RRC_CONNECTED [UE log: lines 1971, 2549 State = NR_RRC_CONNECTED]
 ```
-
 ---
 
 ### Step 2: Compare Against the Terrestrial Procedure (Lab 5 Reference)
