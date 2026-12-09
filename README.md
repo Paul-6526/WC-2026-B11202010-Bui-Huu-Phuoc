@@ -52,5 +52,5 @@ In this lab, you will replace the monolithic gNB from Lab 3 with a split gNB-CU 
   - **Date: Dec 2, 2026**
   - Goal:
     In this lab, you will use the OAI RFsimulator to create a transparent LEO satellite channel and observe how a UE performs synchronization, reads system information (`MIB`, `SIB1`, `SIB19`), completes Random Access, and establishes an RRC connection (`RRCSetupComplete` and `RRC_CONNECTED`) in an NTN environment with long propagation delay and Doppler shift, then compare the NTN procedure against terrestrial NR.
-  -  [ ] Peer review : [Vote the Top3](https://forms.gle/dZknk7FfgeMVy5gW8)
+  -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/u/0/d/e/1FAIpQLSf7LuYRp0jTmfN4hQoChR6NOzXS5q7o7MQa-VEUOvX5YjM2xg/formResponse)
   - Delivery: [My Lab 6 Report](https://github.com/Paul-6526/WC-2026-B11202010-Bui-Huu-Phuoc/blob/main/Lab6/report.md)
