@@ -133,7 +133,6 @@ The objective of this lab is to use the OAI RFsimulator (`ntn-leo` configuration
 ## 5. Task 4: RRC Connection Setup
 
 ### Step 1: Find Msg3 `RRCSetupRequest`
-
 **Extracted Values (`Lab6-NTN-macnr.pcap`):**
 - **RRCSetupRequest frame number:** `14921`
 - **Context RNTI:** `64588` (`0xfc4c`)
@@ -229,6 +228,7 @@ sequenceDiagram
 ### Step 2: Compare Against the Terrestrial Procedure (Lab 5 Reference)
 
 **Reference Terrestrial MSC (Lab 5 — Band 78 rfsim):**
+
 ```mermaid
 sequenceDiagram
     participant UE
