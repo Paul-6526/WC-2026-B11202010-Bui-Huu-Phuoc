@@ -150,6 +150,7 @@ In Frame `490`, the gNB responds to the UE's preamble (`RAPID = 16`) with a **Ra
 
 ## 4. Task 3: Initial  Access MSC Diagram
 
+
 ```mermaid
 sequenceDiagram
     participant UE
