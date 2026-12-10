@@ -59,7 +59,7 @@ The objective of this lab is to use the OAI RFsimulator (`ntn-leo` configuration
 
 **Extracted Values (`Lab6-NTN-macnr.pcap` & `Lab6-NTN-ue.log`):**
 - **SIB19 frame number:** `36`
-- **Transport channel:** `DL-SCH (4)`
+- **Transport channel:** `DL-SCH  (4)`
 - **ntn-UlSyncValidityDuration-r17:** `s5 (0)`
 - **cellSpecificKoffset-r17:** `40`
 - **ta-Common-r17:** `4627000`
