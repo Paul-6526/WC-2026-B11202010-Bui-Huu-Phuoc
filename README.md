@@ -60,4 +60,10 @@ In this lab, you will replace the monolithic gNB from Lab 3 with a split gNB-CU 
   - Goal:
     In this lab, you will deploy FlexRIC as an O-RAN Near-RT RIC connected to an OAI 5G SA gNB over the E2 interface, verify E2 Setup and E42 node discovery (`xapp_hw`), subscribe to periodic UE-level 3GPP KPM measurements (`xapp_kpm_moni`), compare KPI behavior across Idle, Downlink, and Uplink `iperf3` traffic phases, and reconstruct the end-to-end E2/E42 message sequence chart while identifying the open-loop control boundary.
   - Delivery: [My Lab 7 Report](https://github.com/Paul-6526/WC-2026-B11202010-Bui-Huu-Phuoc/blob/main/Lab7/report.md)
-
+  -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScpTLLROBw1Hvy7dODd7aZQt83lIx5AdUedCdexvX-4gMDTjw/viewform)
+- **LAB 8: Channel Models and KPM Observation**
+  - **Date: Dec 16, 2026**
+  - Goal:
+    In this lab, you will enable OAI RFsimulator channel models (`chanmod`) and the telnet server (`telnetsrv`) on the gNB–Near-RT RIC–KPM xApp pipeline, dynamically adjust `noise_power_dB` via telnet between good (`-60 dB`) and degraded (`-5 dB`) downlink conditions, compare KPM telemetry (`DRB.UEThpDl`, `RRU.PrbTotDl`, `DRB.RlcSduDelayDl`) and PHY/MAC HARQ statistics, and explain why PRB utilization alone cannot determine channel quality or throughput.
+  - Delivery: [My Lab 8 Report](https://github.com/Paul-6526/WC-2026-B11202010-Bui-Huu-Phuoc/blob/main/Lab8/README.md)
+  -  [ ] Peer review : [Vote the Top3]
